@@ -1,0 +1,16 @@
+{
+  "name": "GovLocal - Portal de Serviços .gov e Emergência",
+  "short_name": "GovLocal",
+  "description": "Mapeamento de sites governamentais da sua região e chamadas rápidas de emergência.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

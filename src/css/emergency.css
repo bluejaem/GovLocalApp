@@ -1,0 +1,177 @@
+/* Emergency Tab & Quick Dial Component CSS */
+
+.emergency-header-card {
+  background: linear-gradient(135deg, hsl(354, 84%, 57%), hsl(354, 84%, 45%));
+  color: white;
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 24px rgba(239, 68, 68, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.emergency-header-card::after {
+  content: '🚨';
+  position: absolute;
+  right: -10px;
+  bottom: -20px;
+  font-size: 6rem;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.emergency-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.emergency-subtitle {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+/* Quick Action: Share GPS to Emergency Services */
+.location-share-box {
+  margin-top: 14px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.location-text {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.copy-coords-btn {
+  background: white;
+  color: var(--danger-600);
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: var(--radius-xs);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Direct Emergency Cards Grid */
+.emergency-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.emergency-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 5px solid var(--danger-500);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.emergency-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.emergency-card-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.emergency-number-badge {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--danger-600);
+  background-color: var(--danger-bg);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  min-width: 58px;
+  text-align: center;
+}
+
+.emergency-label {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.emergency-desc {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.call-now-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--danger-500);
+  color: white;
+  font-size: 0.88rem;
+  font-weight: 800;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.35);
+  transition: var(--transition-fast);
+  white-space: nowrap;
+}
+
+.call-now-btn:hover {
+  background-color: var(--danger-600);
+  transform: scale(1.03);
+}
+
+/* Quick Tips Accordion / Cards */
+.tips-section {
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  padding: 16px;
+}
+
+.tip-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.tip-item:last-child {
+  border-bottom: none;
+}
+
+.tip-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.tip-text {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.tip-text strong {
+  color: var(--text-main);
+  display: block;
+  margin-bottom: 2px;
+}
